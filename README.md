@@ -7,157 +7,26 @@
   <img src="https://komarev.com/ghpvc/?username=dkysuarez&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
----
-
-## About me
-
-```python
-from dataclasses import dataclass, field
-
-
-@dataclass
-class Ali:
-    alias: str = "Dky"
-    role: str = "Data & AI Engineer @ SOAINT"
-    industries: list = field(default_factory=lambda: [
-        "Insurance", "Retail", "Consulting",
-    ])
-    daily_stack: list = field(default_factory=lambda: [
-        "Azure Data Factory", "SQL Server", "Microsoft Fabric",
-        "Power BI + DAX", "Python",
-    ])
-    learning_now: list = field(default_factory=lambda: [
-        "Apache Spark", "Kafka", "Airflow", "AI agents",
-    ])
-    principle: str = "If I say it, I deliver it."
-
-    def how_i_work(self) -> list[str]:
-        return ["understand the problem", "design the data",
-                "automate it", "make it trustworthy"]
-
-    def origin_story(self) -> str:
-        return ("2016: repairing electronics. "
-                "Behind every problem there's a person waiting.")
-```
-
-- I build **end-to-end data pipelines**: orchestration in ADF, business logic in SQL stored procedures, lakehouse layers in Fabric.
-- I design **Power BI models** that actually scale: star schemas, clean DAX, metrics people trust.
-- I'm focused on **AI over real business data**: conversational analytics, RAG, and the security layer nobody wants to skip.
-- Clients first: I'd rather explain the plan before writing a single line than fix a wrong solution later.
-
----
-
-## How I build data platforms
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="About me: data pipelines, BI, AI on real data, clients first"/>
+</p>
 
 <p align="center">
   <img src="./assets/architecture.svg" width="100%" alt="Sources, Data Factory, Bronze, Silver, Gold, Power BI and AI agents"/>
 </p>
 
----
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack"/>
+</p>
 
-## Tech stack
-
-<table>
-  <tr>
-    <td align="center" width="170"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,js,ts,bash&theme=dark" alt="Languages"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Data Engineering</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logoColor=white" alt="Azure Data Factory"/>
-      <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square" alt="Microsoft Fabric"/>
-      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/>
-      <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark"/>
-      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
-      <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Analytics & BI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI"/>
-      <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&labelColor=0D1117" alt="DAX"/>
-      <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square" alt="Tableau"/>
-      <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio"/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI & ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-      <img src="https://img.shields.io/badge/RAG-A855F7?style=flat-square" alt="RAG"/>
-      <img src="https://img.shields.io/badge/LLM%20Agents-00D9FF?style=flat-square&labelColor=0D1117" alt="LLM Agents"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend & Web</b></td>
-    <td><img src="https://skillicons.dev/icons?i=django,fastapi,spring,react,html,css&theme=dark" alt="Backend and web"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,docker,azure,git,github,linux,vscode&theme=dark" alt="Databases and DevOps"/></td>
-  </tr>
-</table>
-
----
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dkysuarez/erp-analytics">ERP Conversational Analytics</a></h3>
-      <p>Ask your ERP questions in plain language and get answers, charts and alerts. Built for <b>ERPNext v16</b>, with role-based access, hidden SQL and a second security layer so AI never becomes a data leak.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/LLM-A855F7?style=flat-square"/>
-        <img src="https://img.shields.io/badge/ERPNext-0089FF?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      </p>
-      <a href="https://github.com/dkysuarez/erp-analytics"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-0D1117?style=flat-square&labelColor=1F6FEB"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>CubaComida & CubaPrecios</h3>
-      <p>Price comparators for the Cuban market (food and electronics). Scraping, normalization and search so people can find the best price, and a bridge between buyers and local sellers.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Web%20Scraping-00D9FF?style=flat-square&labelColor=0D1117"/>
-        <img src="https://img.shields.io/badge/Data%20Pipelines-1F6FEB?style=flat-square"/>
-      </p>
-      <sub>Live products used by real people</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dkysuarez/paper-finder">Paper Finder</a></h3>
-      <p>Browser extension that finds <b>legal, free versions</b> of academic papers, designed to go beyond Unpaywall.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/WebExtensions-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white"/>
-      </p>
-      <a href="https://github.com/dkysuarez/paper-finder"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-0D1117?style=flat-square&labelColor=1F6FEB"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ON-CALL</h3>
-      <p>A game-like web app to learn <b>Kafka, Airflow and Spark</b> by fixing simulated production incidents, because data engineering is learned under pressure.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-      </p>
-      <sub>In development</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## GitHub stats
+<p align="center">
+  <a href="https://github.com/dkysuarez/erp-analytics"><img src="./assets/project-erp.svg" width="49%" alt="ERP Conversational Analytics"/></a>
+  <img src="./assets/project-cuba.svg" width="49%" alt="CubaComida and CubaPrecios"/>
+</p>
+<p align="center">
+  <a href="https://github.com/dkysuarez/paper-finder"><img src="./assets/project-paper.svg" width="49%" alt="Paper Finder"/></a>
+  <img src="./assets/project-oncall.svg" width="49%" alt="ON-CALL"/>
+</p>
 
 <p align="center">
   <img src="./assets/stats.svg" width="100%" alt="GitHub stats: contributions, commits, streak, languages and weekly activity"/>
@@ -170,13 +39,8 @@ class Ali:
 
 <!-- Snake, generated daily into the "output" branch by .github/workflows/profile-assets.yml -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dkysuarez/dkysuarez/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/dkysuarez/dkysuarez/output/github-snake.svg" alt="Snake eating my contributions"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/dkysuarez/dkysuarez/output/github-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
 </p>
-
----
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="First I solve problems. Then I'm a programmer."/>
