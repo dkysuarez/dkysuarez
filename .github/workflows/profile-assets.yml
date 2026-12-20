@@ -22,6 +22,7 @@ jobs:
 
       - name: Give the snake a dark card background
         run: |
+          sudo chown -R $(id -u):$(id -g) dist
           python3 - <<'PY'
           import re
           p = "dist/github-snake-dark.svg"
