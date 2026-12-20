@@ -1,18 +1,9 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1F6FEB,100:A855F7&height=220&section=header&text=Ali%20Su%C3%A1rez%20Gonz%C3%A1lez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Data%20%26%20AI%20Engineer%20%E2%80%A2%20I%20solve%20problems%20first%2C%20I%20write%20code%20second&descAlignY=58&descSize=17" width="100%" alt="Ali Suárez González — Data & AI Engineer"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dkysuarez">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=Building+data+platforms+on+Azure+%26+Microsoft+Fabric;Turning+raw+data+into+decisions+with+Power+BI+%2B+DAX;Putting+AI+agents+safely+on+top+of+business+data;Python+%E2%80%A2+SQL+%E2%80%A2+Spark+%E2%80%A2+Kafka+%E2%80%A2+Airflow" alt="Typing SVG"/>
-  </a>
+  <img src="./assets/header.svg" width="100%" alt="Ali Suárez González — Data &amp; AI Engineer"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alisuarezgonzalez"><img src="https://img.shields.io/badge/LinkedIn-alisuarezgonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Focus-Data%20%26%20AI%20Engineering-A855F7?style=for-the-badge" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20projects-00D9FF?style=for-the-badge&labelColor=0D1117" alt="Open to remote projects"/>
   <img src="https://komarev.com/ghpvc/?username=dkysuarez&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
@@ -50,23 +41,9 @@ class Ali:
 
 ## How I build data platforms
 
-```mermaid
-flowchart LR
-    A[(ERP / CRM / Files / APIs)] -->|Ingest| B[Azure Data Factory]
-    B --> C[Bronze<br/>raw]
-    C -->|Clean & validate| D[Silver<br/>conformed]
-    D -->|Business rules<br/>SQL / PySpark| E[Gold<br/>models]
-    E --> F[Power BI<br/>semantic model + DAX]
-    E --> G[AI agents<br/>NL → insights]
-    G -.->|Guardrails · roles · audit| E
-
-    style B fill:#1F6FEB,stroke:#58A6FF,color:#fff
-    style C fill:#6E4A2E,stroke:#CD7F32,color:#fff
-    style D fill:#4B5563,stroke:#C0C0C0,color:#fff
-    style E fill:#7A5C00,stroke:#FFD700,color:#fff
-    style F fill:#0D1117,stroke:#F2C811,color:#fff
-    style G fill:#0D1117,stroke:#A855F7,color:#fff
-```
+<p align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="Sources, Data Factory, Bronze, Silver, Gold, Power BI and AI agents"/>
+</p>
 
 ---
 
@@ -172,23 +149,6 @@ flowchart LR
 
 ---
 
-## Journey
-
-<details>
-<summary><b>Click to expand</b></summary>
-<br/>
-
-| When | What | What it taught me |
-|:---:|---|---|
-| **2016** | Electronics repair | Behind every problem there's a person waiting |
-| **2020** | Content creation & digital marketing | Data is only useful if people understand it |
-| **Before SOAINT** | Web development, data analysis & data science (Wildnet Group) | Shipping beats perfect |
-| **Now** | Data & AI Engineer at **SOAINT** | Enterprise data platforms, BI and AI for real clients |
-
-</details>
-
----
-
 ## GitHub stats
 
 <p align="center">
@@ -223,9 +183,5 @@ flowchart LR
 ---
 
 <p align="center">
-  <i>"First I solve problems. Then I'm a programmer."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,55:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="First I solve problems. Then I'm a programmer."/>
 </p>
