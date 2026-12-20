@@ -14,22 +14,30 @@
 ```python
 from dataclasses import dataclass, field
 
+
 @dataclass
 class Ali:
     alias: str = "Dky"
     role: str = "Data & AI Engineer @ SOAINT"
-    industries: list = field(default_factory=lambda: ["Insurance", "Retail", "Consulting"])
-    daily_stack: list = field(default_factory=lambda: [
-        "Azure Data Factory", "SQL Server", "Microsoft Fabric", "Power BI + DAX", "Python",
+    industries: list = field(default_factory=lambda: [
+        "Insurance", "Retail", "Consulting",
     ])
-    learning_now: list = field(default_factory=lambda: ["Apache Spark", "Kafka", "Airflow", "AI agents"])
+    daily_stack: list = field(default_factory=lambda: [
+        "Azure Data Factory", "SQL Server", "Microsoft Fabric",
+        "Power BI + DAX", "Python",
+    ])
+    learning_now: list = field(default_factory=lambda: [
+        "Apache Spark", "Kafka", "Airflow", "AI agents",
+    ])
     principle: str = "If I say it, I deliver it."
 
-    def how_i_work(self) -> str:
-        return "Understand the problem → design the data → automate it → make it trustworthy."
+    def how_i_work(self) -> list[str]:
+        return ["understand the problem", "design the data",
+                "automate it", "make it trustworthy"]
 
     def origin_story(self) -> str:
-        return "Started in 2016 repairing electronics: behind every problem there's a person waiting."
+        return ("2016: repairing electronics. "
+                "Behind every problem there's a person waiting.")
 ```
 
 - I build **end-to-end data pipelines**: orchestration in ADF, business logic in SQL stored procedures, lakehouse layers in Fabric.
@@ -103,7 +111,7 @@ class Ali:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>ERP Conversational Analytics</h3>
+      <h3><a href="https://github.com/dkysuarez/erp-analytics">ERP Conversational Analytics</a></h3>
       <p>Ask your ERP questions in plain language and get answers, charts and alerts. Built for <b>ERPNext v16</b>, with role-based access, hidden SQL and a second security layer so AI never becomes a data leak.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -111,7 +119,7 @@ class Ali:
         <img src="https://img.shields.io/badge/ERPNext-0089FF?style=flat-square"/>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
       </p>
-      <sub>Repository going public soon</sub>
+      <a href="https://github.com/dkysuarez/erp-analytics"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-0D1117?style=flat-square&labelColor=1F6FEB"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>CubaComida & CubaPrecios</h3>
@@ -152,24 +160,12 @@ class Ali:
 ## GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dkysuarez&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=A855F7&ring_color=A855F7" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkysuarez&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dkysuarez&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dkysuarez&bg_color=0D1117&color=C9D1D9&line=A855F7&point=00D9FF&area=true&area_color=A855F7&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph"/>
+  <img src="./assets/stats.svg" width="100%" alt="GitHub stats: contributions, commits, streak, languages and weekly activity"/>
 </p>
 
 <!-- 3D contribution calendar, generated daily by .github/workflows/profile-assets.yml -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
-    <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution calendar"/>
-  </picture>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 </p>
 
 <!-- Snake, generated daily into the "output" branch by .github/workflows/profile-assets.yml -->

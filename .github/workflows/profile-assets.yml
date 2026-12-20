@@ -28,11 +28,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  contrib-3d:
+  stats-and-3d:
     runs-on: ubuntu-latest
     needs: snake
     steps:
       - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        run: python3 .github/scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
 
       - name: Generate 3D contribution calendar
         uses: yoshi389111/github-profile-3d-contrib@latest
@@ -40,8 +46,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit 3D calendar
+      - name: Commit generated assets
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update 3D contribution calendar"
-          file_pattern: "profile-3d-contrib/*.svg"
+          commit_message: "chore: update profile stats and 3D calendar"
+          file_pattern: "assets/stats.svg profile-3d-contrib/*.svg"
