@@ -23,14 +23,14 @@
   <rect x="40" y="92" width="170" height="104" rx="12" fill="#0D1117" stroke="#30363D"/>
   <rect x="40" y="92" width="3" height="104" rx="1.5" fill="#00D9FF"/>
   <text x="58" y="118" class="l" style="font-size:10px">CONTRIBUTIONS</text>
-  <text x="58" y="158" class="v" font-size="34">518</text>
+  <text x="58" y="158" class="v" font-size="34">520</text>
   <text x="58" y="180" class="s" style="font-size:11px">last 12 months</text>
 </g>
 <g class="fade" style="animation-delay:0.12s">
   <rect x="225" y="92" width="170" height="104" rx="12" fill="#0D1117" stroke="#30363D"/>
   <rect x="225" y="92" width="3" height="104" rx="1.5" fill="#58A6FF"/>
   <text x="243" y="118" class="l" style="font-size:10px">COMMITS</text>
-  <text x="243" y="158" class="v" font-size="34">308</text>
+  <text x="243" y="158" class="v" font-size="34">309</text>
   <text x="243" y="180" class="s" style="font-size:11px">last 12 months</text>
 </g>
 <g class="fade" style="animation-delay:0.24s">
@@ -38,7 +38,7 @@
   <rect x="410" y="92" width="3" height="104" rx="1.5" fill="#A855F7"/>
   <text x="428" y="118" class="l" style="font-size:10px">BEST STREAK</text>
   <text x="428" y="158" class="v" font-size="34">8d</text>
-  <text x="428" y="180" class="s" style="font-size:11px">current: 4 days</text>
+  <text x="428" y="180" class="s" style="font-size:11px">current: 5 days</text>
 </g>
 <g class="fade" style="animation-delay:0.36s">
   <rect x="40" y="210" width="170" height="104" rx="12" fill="#0D1117" stroke="#30363D"/>
@@ -77,13 +77,13 @@
 <circle cx="646" cy="200" r="5" fill="#41b883"/><text x="660" y="204" font-family="SG" font-weight="500" font-size="15" fill="#E6EDF3">Vue</text><text x="890" y="204" text-anchor="end" class="s">0.7%</text>
 <circle cx="916" cy="200" r="5" fill="#ff3e00"/><text x="930" y="204" font-family="SG" font-weight="500" font-size="15" fill="#E6EDF3">Svelte</text><text x="1160" y="204" text-anchor="end" class="s">0.0%</text>
 <text x="640" y="262" class="l">HIGHLIGHTS</text><path d="M640 276 H1160" stroke="#30363D"/>
-<g class="fade" style="animation-delay:0.70s"><text x="640" y="298" class="l" style="font-size:10px">ACTIVE DAYS</text><text x="640" y="326" class="v" font-size="24">43</text><text x="640" y="343" class="s" style="font-size:11px">with contributions</text></g>
+<g class="fade" style="animation-delay:0.70s"><text x="640" y="298" class="l" style="font-size:10px">ACTIVE DAYS</text><text x="640" y="326" class="v" font-size="24">44</text><text x="640" y="343" class="s" style="font-size:11px">with contributions</text></g>
 <g class="fade" style="animation-delay:0.82s"><text x="820" y="298" class="l" style="font-size:10px">BEST DAY</text><text x="820" y="326" class="v" font-size="24">80</text><text x="820" y="343" class="s" style="font-size:11px">2026-02-13</text></g>
-<g class="fade" style="animation-delay:0.94s"><text x="1000" y="298" class="l" style="font-size:10px">PRIVATE</text><text x="1000" y="326" class="v" font-size="24">193</text><text x="1000" y="343" class="s" style="font-size:11px">in private repos</text></g>
+<g class="fade" style="animation-delay:0.94s"><text x="1000" y="298" class="l" style="font-size:10px">PRIVATE</text><text x="1000" y="326" class="v" font-size="24">194</text><text x="1000" y="343" class="s" style="font-size:11px">in private repos</text></g>
 <text x="40" y="374" class="l">WEEKLY ACTIVITY</text>
-<text x="1160" y="374" text-anchor="end" class="s">2025-12-21  to  2026-12-24</text>
-<path d="M40,446 L40.0,420.0 61.5,409.8 83.1,446.0 104.6,446.0 126.2,446.0 147.7,446.0 169.2,439.3 190.8,394.7 212.3,429.4 233.8,446.0 255.4,446.0 276.9,434.3 298.5,428.3 320.0,388.0 341.5,431.1 363.1,443.1 384.6,446.0 406.2,446.0 427.7,446.0 449.2,446.0 470.8,446.0 492.3,446.0 513.8,446.0 535.4,446.0 556.9,446.0 578.5,446.0 600.0,446.0 621.5,446.0 643.1,446.0 664.6,446.0 686.2,446.0 707.7,446.0 729.2,446.0 750.8,446.0 772.3,446.0 793.8,439.3 815.4,446.0 836.9,446.0 858.5,446.0 880.0,446.0 901.5,446.0 923.1,446.0 944.6,446.0 966.2,420.9 987.7,441.6 1009.2,446.0 1030.8,436.6 1052.3,446.0 1073.8,446.0 1095.4,446.0 1116.9,430.5 1138.5,439.3 1160.0,431.7 L1160,446 Z" fill="url(#area)"/>
-<polyline points="40.0,420.0 61.5,409.8 83.1,446.0 104.6,446.0 126.2,446.0 147.7,446.0 169.2,439.3 190.8,394.7 212.3,429.4 233.8,446.0 255.4,446.0 276.9,434.3 298.5,428.3 320.0,388.0 341.5,431.1 363.1,443.1 384.6,446.0 406.2,446.0 427.7,446.0 449.2,446.0 470.8,446.0 492.3,446.0 513.8,446.0 535.4,446.0 556.9,446.0 578.5,446.0 600.0,446.0 621.5,446.0 643.1,446.0 664.6,446.0 686.2,446.0 707.7,446.0 729.2,446.0 750.8,446.0 772.3,446.0 793.8,439.3 815.4,446.0 836.9,446.0 858.5,446.0 880.0,446.0 901.5,446.0 923.1,446.0 944.6,446.0 966.2,420.9 987.7,441.6 1009.2,446.0 1030.8,436.6 1052.3,446.0 1073.8,446.0 1095.4,446.0 1116.9,430.5 1138.5,439.3 1160.0,431.7" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3000" stroke-dashoffset="3000"><animate attributeName="stroke-dashoffset" from="3000" to="0" dur="2s" fill="freeze"/></polyline>
+<text x="1160" y="374" text-anchor="end" class="s">2025-12-21  to  2026-12-25</text>
+<path d="M40,446 L40.0,420.0 61.5,409.8 83.1,446.0 104.6,446.0 126.2,446.0 147.7,446.0 169.2,439.3 190.8,394.7 212.3,429.4 233.8,446.0 255.4,446.0 276.9,434.3 298.5,428.3 320.0,388.0 341.5,431.1 363.1,443.1 384.6,446.0 406.2,446.0 427.7,446.0 449.2,446.0 470.8,446.0 492.3,446.0 513.8,446.0 535.4,446.0 556.9,446.0 578.5,446.0 600.0,446.0 621.5,446.0 643.1,446.0 664.6,446.0 686.2,446.0 707.7,446.0 729.2,446.0 750.8,446.0 772.3,446.0 793.8,439.3 815.4,446.0 836.9,446.0 858.5,446.0 880.0,446.0 901.5,446.0 923.1,446.0 944.6,446.0 966.2,420.9 987.7,441.6 1009.2,446.0 1030.8,436.6 1052.3,446.0 1073.8,446.0 1095.4,446.0 1116.9,430.5 1138.5,439.3 1160.0,430.5 L1160,446 Z" fill="url(#area)"/>
+<polyline points="40.0,420.0 61.5,409.8 83.1,446.0 104.6,446.0 126.2,446.0 147.7,446.0 169.2,439.3 190.8,394.7 212.3,429.4 233.8,446.0 255.4,446.0 276.9,434.3 298.5,428.3 320.0,388.0 341.5,431.1 363.1,443.1 384.6,446.0 406.2,446.0 427.7,446.0 449.2,446.0 470.8,446.0 492.3,446.0 513.8,446.0 535.4,446.0 556.9,446.0 578.5,446.0 600.0,446.0 621.5,446.0 643.1,446.0 664.6,446.0 686.2,446.0 707.7,446.0 729.2,446.0 750.8,446.0 772.3,446.0 793.8,439.3 815.4,446.0 836.9,446.0 858.5,446.0 880.0,446.0 901.5,446.0 923.1,446.0 944.6,446.0 966.2,420.9 987.7,441.6 1009.2,446.0 1030.8,436.6 1052.3,446.0 1073.8,446.0 1095.4,446.0 1116.9,430.5 1138.5,439.3 1160.0,430.5" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3000" stroke-dashoffset="3000"><animate attributeName="stroke-dashoffset" from="3000" to="0" dur="2s" fill="freeze"/></polyline>
 <circle cx="320.0" cy="388.0" r="4" fill="#00D9FF"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
-<text x="1160" y="464" text-anchor="end" font-family="JB" font-size="10" fill="#484F58">updated 2026-12-24</text>
+<text x="1160" y="464" text-anchor="end" font-family="JB" font-size="10" fill="#484F58">updated 2026-12-25</text>
 </svg>
