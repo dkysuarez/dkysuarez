@@ -25,7 +25,11 @@
 </p>
 <p align="center">
   <a href="https://github.com/dkysuarez/paper-finder"><img src="./assets/project-paper.svg" width="49%" alt="Paper Finder"/></a>
-  <img src="./assets/project-oncall.svg" width="49%" alt="ON-CALL"/>
+  <a href="https://github.com/dkysuarez/crypto_risk_engine"><img src="./assets/project-crypto.svg" width="49%" alt="Crypto Risk Engine"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/dkysuarez/pitch_analyzer"><img src="./assets/project-pitch.svg" width="49%" alt="Pitch Effectiveness Analyzer"/></a>
+  <a href="https://github.com/dkysuarez/undervalued_gems_scout"><img src="./assets/project-gems.svg" width="49%" alt="Undervalued Gems Scout"/></a>
 </p>
 
 <p align="center">
