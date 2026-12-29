@@ -21,7 +21,11 @@
 
 <p align="center">
   <a href="https://github.com/dkysuarez/erp-analytics"><img src="./assets/project-erp.svg" width="49%" alt="ERP Conversational Analytics"/></a>
-  <img src="./assets/project-cuba.svg" width="49%" alt="CubaComida and CubaPrecios"/>
+  <a href="https://cubacomida.github.io/"><img src="./assets/project-cubacomida.svg" width="49%" alt="CubaComida"/></a>
+</p>
+<p align="center">
+  <a href="https://cuba-electronica.github.io/"><img src="./assets/project-cubaelectronica.svg" width="49%" alt="CubaElectrónica"/></a>
+  <a href="https://github.com/dkysuarez/asistente-vivienda-cuba"><img src="./assets/project-vivienda.svg" width="49%" alt="Cuban Housing Law Assistant"/></a>
 </p>
 <p align="center">
   <a href="https://github.com/dkysuarez/paper-finder"><img src="./assets/project-paper.svg" width="49%" alt="Paper Finder"/></a>
